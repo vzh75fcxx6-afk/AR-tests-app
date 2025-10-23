@@ -1,0 +1,17 @@
+{
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "resources" : [
+    {
+      "filename" : "mural1.arreferenceimage"
+    },
+    {
+      "filename" : "mural2.arreferenceimage"
+    },
+    {
+      "filename" : "mural3.arreferenceimage"
+    }
+  ]
+}
